@@ -10,6 +10,16 @@ for each chat:
 
 You can use either one, or both.
 
+![Nachos AI home screen](screenshots/home.png)
+
+| Chat with web search | Cloud and local models side by side |
+| --- | --- |
+| ![A chat answer with web sources](screenshots/chat.png) | ![The model picker with NVIDIA and on-this-PC models](screenshots/models.png) |
+
+| Pictures made on your PC |
+| --- |
+| ![The Images page](screenshots/images.png) |
+
 ## How to download and install
 
 **You need:** Windows 10 or 11 (64-bit). No admin rights, no account and no Java needed.
